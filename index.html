@@ -36,10 +36,10 @@ time{background:light-dark(#fff0e6,#40210d);color:light-dark(#a03c00,#ffb486);fo
 @media(max-width:680px){li{grid-template-columns:1fr;padding:16px}time{justify-self:start;order:-1;margin-bottom:10px;font-size:15px}ol{padding-left:24px}li::before{left:-26px}ol::before{left:5px}.z select{flex:1 1 130px}}
 #meer{display:block;margin:28px auto 0;background:#0a2cca;border-color:#0a2cca;color:#fff}#meer[hidden]{display:none}
 footer{background:#0a2cca;color:#fff;padding-block:26px;font-size:15px}footer p{margin:0;max-width:75ch}footer a{color:#fff}
-.embed header{display:none}.embed main{padding-block:8px 24px}.embed .w{padding-inline:4px}.embed footer{background:none;color:var(--soft);padding-block:8px}.embed footer .w{padding-inline:4px}.embed footer a{color:var(--blauw)}
+.embed:not(.pagina) header{display:none}.pagina header{padding-block:32px 28px}.embed main{padding-block:8px 24px}.pagina main{padding-block:28px}.embed:not(.pagina) .w{padding-inline:4px}.embed footer{background:none;color:var(--soft);padding-block:8px}.embed footer .w{padding-inline:4px}.embed footer a{color:var(--blauw)}
 #klein{display:none}
-@media(max-height:400px){.embed main,.embed footer{display:none}.embed #klein{display:grid;place-content:center;justify-items:center;gap:10px;height:100vh;background:#0a2cca;color:#fff;text-align:center;padding:12px}#klein strong{font-size:22px;line-height:1.2}#klein a{background:#ff6400;color:#1d1d1d;font-weight:700;text-decoration:none;border-radius:24px;padding:10px 22px}}
-</style><script>if(new URLSearchParams(location.search).has('embed')){document.documentElement.classList.add('embed');document.documentElement.dataset.theme='light'}</script></head><body>
+@media(max-height:400px){.embed main,.embed footer,.embed.pagina header{display:none}.embed #klein{display:grid;place-content:center;justify-items:center;gap:10px;height:100vh;background:#0a2cca;color:#fff;text-align:center;padding:12px}#klein strong{font-size:22px;line-height:1.2}#klein a{background:#ff6400;color:#1d1d1d;font-weight:700;text-decoration:none;border-radius:24px;padding:10px 22px}}
+</style><script>if(new URLSearchParams(location.search).has('embed')){document.documentElement.classList.add('embed');if(/embed=pagina/.test(location.search))document.documentElement.classList.add('pagina');document.documentElement.dataset.theme='light'}</script></head><body>
 <header><div class="w"><b>Raadswerk</b><h1>Tijdlijn</h1><p>Alle moties, amendementen, voorstellen en vragen van VVD Heemskerk sinds 1 april 2026. Filter op soort, raadslid of jaar, of zoek op onderwerp.</p></div></header>
 <div id="klein"><strong id="kort">Tijdlijn van ons raadswerk</strong><a href="https://mdh-jwd.github.io/tijdlijn-vvd-heemskerk/" target="_blank" rel="noopener">Bekijk de tijdlijn</a></div>
 <main class="w">
@@ -62,7 +62,9 @@ const r=alles.filter(s=>(!soort||s.soort===soort)&&(!w||s.indieners.includes(w))
 $('lijst').innerHTML=r.slice(0,max).map(kaart).join('');$('meer').hidden=r.length<=max;
 $('n').textContent=r.length?r.length+(r.length===1?' stuk':' stukken'):'Geen stukken gevonden. Kies een ander filter of zoekwoord.'}
 const tel=(f,x)=>alles.filter(s=>f(s,x)).length;
-fetch('data.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{alles=d.stukken;
+const lees=u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()});
+// Eerst de nieuwste stand uit GitHub, anders het bestand naast deze pagina
+lees('https://raw.githubusercontent.com/mdh-jwd/tijdlijn-vvd-heemskerk/main/data.json').catch(()=>lees('data.json')).then(d=>{alles=d.stukken;
 alles.forEach(s=>s.z=norm([s.titel,s.officieel,s.tekst,s.kenmerk,...s.indieners,...s.fracties].join(' ')));
 $('soort').innerHTML=`<button type="button" aria-pressed="true" data-s="">Alles (${alles.length})</button>`+Object.keys(SOORT).map(k=>[k,tel((s,x)=>s.soort===x,k)]).filter(k=>k[1]).map(([k,n])=>`<button type="button" aria-pressed="false" data-s="${k}">${SOORT[k]} (${n})</button>`).join('');
 const opt=(id,naam,xs,f)=>$(id).innerHTML=`<option value="">${naam}</option>`+xs.map(x=>[x,tel(f,x)]).filter(x=>x[1]).map(([x,n])=>`<option value="${esc(x)}">${esc(x)} (${n})</option>`).join('');

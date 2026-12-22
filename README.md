@@ -4,4 +4,5 @@ Alle moties, amendementen, initiatiefvoorstellen, schriftelijke en technische vr
 
 - `index.html` is de pagina en `data.json` bevat de stukken.
 - `teksten.json` bevat eigen titels, uitleg en links naar nieuwsartikelen, per nummer uit het raadsregister.
-- `sync.py` leest het openbare raadsregister uit. Dit draait nog niet automatisch: daarvoor is eerst een afspraak met Notubiz nodig.
+- `sync.py` leest elke ochtend het openbare raadsregister uit en schrijft `data.json`. Meteen bijwerken: tabblad Actions, Tijdlijn bijwerken, Run workflow.
+- Gaat het uitlezen mis, dan blijft de laatste goede versie staan.
