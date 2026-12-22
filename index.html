@@ -39,15 +39,16 @@ time{background:light-dark(#fff0e6,#40210d);color:light-dark(#a03c00,#ffb486);fo
 @media(max-width:680px){li{grid-template-columns:1fr;padding:16px}time{justify-self:start;order:-1;margin-bottom:10px;font-size:15px}ol{padding-left:24px}li::before{left:-26px}ol::before{left:5px}.z select{flex:1 1 130px}}
 #meer{display:block;margin:28px auto 0;background:#0a2cca;border-color:#0a2cca;color:#fff}#meer[hidden]{display:none}
 footer{background:#0a2cca;color:#fff;padding-block:26px;font-size:15px}footer p{margin:0;max-width:75ch}footer a{color:#fff}
-.embed:not(.pagina) header{display:none}.pagina header{padding-block:36px 40px}.pagina h1{font-size:48px}.embed main{padding-block:8px 24px}.pagina main{padding-block:28px}.embed:not(.pagina) .w{padding-inline:4px}.embed footer{background:none;color:var(--soft);padding-block:8px}.embed footer .w{padding-inline:4px}.embed footer a{color:var(--blauw)}
+.embed:not(.pagina) header{display:none}.pagina header{padding-block:20px 22px}.pagina h1{font-size:36px;margin:0 0 4px}.pagina header p{max-width:none}.pagina header b,.pagina header .f{display:none}.embed main{padding-block:8px 24px}.pagina main{padding-block:20px 28px;min-height:100vh}.embed:not(.pagina) .w{padding-inline:4px}.embed footer{background:none;color:var(--soft);padding-block:8px}.embed footer .w{padding-inline:4px}.embed footer a{color:var(--blauw)}
 header a{color:#fff;display:inline-block;padding-block:10px;margin-bottom:6px}.embed header a,.embed header br{display:none}select[hidden]{display:none}
+@media(min-width:681px){.b{display:flex;gap:8px;margin-bottom:12px}.b #zoek{flex:1 1 200px}.b .z{margin:0;flex-wrap:nowrap}.b .z select{flex:0 0 205px}.k{margin-bottom:12px}#n{margin-bottom:14px}}
 @media(max-width:680px){header{padding-block:14px 24px}header p{font-size:16px}h1{font-size:36px;margin-bottom:8px}main{padding-block:18px 36px}.k{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-20px;padding:3px 20px;margin-bottom:12px}.k::-webkit-scrollbar{display:none}.k button{flex:none;padding-inline:15px}.z{margin:8px 0}.z select{padding-inline:12px 4px;font-size:15px}#n{margin-bottom:12px}h2{font-size:19px}li{margin-bottom:16px}.embed .k{margin-inline:-4px;padding-inline:4px}.pagina .w{padding-inline:14px}.pagina .k{margin-inline:-14px;padding-inline:14px}.pagina li{padding:14px}.pagina ol{padding-left:20px}.pagina li::before{left:-22px}.pagina ol::before{left:4px}.pagina header{padding-block:14px 16px}.pagina header b,.pagina header .f{display:none}.pagina h1{font-size:28px;margin:0 0 4px}.pagina header p{font-size:15px;line-height:1.45}.pagina main{padding-block:14px 20px}.pagina #n{margin-bottom:8px;font-size:14px}.pagina h2{margin:7px 0 4px}.pagina li{margin-bottom:12px}.pagina li p{margin-bottom:5px;font-size:15px;line-height:1.5}.pagina li p.i{font-size:13px}.pagina .t{font-size:13px;gap:5px}.pagina .t span{padding:1px 9px}.pagina .t i{position:absolute;top:16px;right:14px}.pagina time{font-size:14px;padding:2px 11px;margin-bottom:8px}}
 </style><script>if(new URLSearchParams(location.search).has('embed')){document.documentElement.classList.add('embed');if(/embed=pagina/.test(location.search))document.documentElement.classList.add('pagina');document.documentElement.dataset.theme='light'}</script></head><body>
 <header><div class="w"><a href="https://www.vvd.nl/gemeente-heemskerk/">Terug naar VVD Heemskerk</a><br><b>Raadswerk</b><h1>Tijdlijn</h1><p>Alle moties, amendementen, voorstellen en vragen van VVD Heemskerk uit de huidige raadsperiode. <span class="f">Filter op soort, raadslid of uitslag, of zoek op onderwerp.</span></p></div></header>
 <main class="w">
 <div class="k" id="soort" role="group" aria-label="Soort stuk"></div>
-<input id="zoek" type="search" placeholder="Zoek op titel, kenmerk of indiener" aria-label="Zoek op titel, kenmerk of indiener">
-<div class="z"><select id="wie" aria-label="Raadslid"></select><select id="uitslag" aria-label="Uitslag"></select><select id="jaar" aria-label="Jaar"></select></div>
+<div class="b"><input id="zoek" type="search" placeholder="Zoek op titel, kenmerk of indiener" aria-label="Zoek op titel, kenmerk of indiener">
+<div class="z"><select id="wie" aria-label="Raadslid"></select><select id="uitslag" aria-label="Uitslag"></select><select id="jaar" aria-label="Jaar"></select></div></div>
 <p id="n" aria-live="polite">Tijdlijn laden</p><ol id="lijst"></ol><button id="meer" type="button">Toon meer</button></main>
 <footer><div class="w"><p><span id="stand"></span> Bron: het openbare <a href="https://heemskerk.raadsinformatie.nl/modules/6/moties_en_amendementen/view" target="_blank" rel="noopener">raadsregister van Heemskerk</a>. Bij moties en amendementen staat de dag van de raadsvergadering, bij vragen de dag van indiening.</p></div></footer>
 <script>{
@@ -68,6 +69,8 @@ const kies=(k,v)=>alles.filter(s=>Object.keys(past).every(f=>past[f](s,f===k?v:n
 const r=kies();
 $('lijst').innerHTML=r.slice(0,max).map(kaart).join('');$('meer').hidden=r.length<=max;
 $('n').textContent=r.length?r.length+(r.length===1?' stuk':' stukken'):'Geen stukken gevonden. Kies een ander filter of zoekwoord.'}
+// Na het filteren schuift de kop weg, zodat de resultaten meteen in beeld staan
+const naarLijst=()=>scrollTo({top:document.querySelector('main').offsetTop,behavior:'auto'});
 const tel=(f,x)=>alles.filter(s=>f(s,x)).length;
 const lees=u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()});
 // Eerst de nieuwste stand uit GitHub, anders het bestand naast deze pagina
@@ -79,6 +82,6 @@ opt('wie','Alle raadsleden',VVD,(s,x)=>s.indieners.includes(x));opt('uitslag','A
 $('jaar').hidden=$('jaar').options.length<3;$('stand').textContent='Bijgewerkt op '+new Date(d.bijgewerkt).toLocaleString('nl-NL',{dateStyle:'long',timeStyle:'short'})+'.';
 const h=decodeURIComponent(location.hash.slice(1));if(h&&alles.some(s=>anker(s)===h))max=alles.length;toon();if(h)$(h)?.scrollIntoView();
 }).catch(()=>{$('n').innerHTML='De tijdlijn laadt nu niet. Bekijk de stukken in het <a href="https://heemskerk.raadsinformatie.nl/modules/6/moties_en_amendementen/view" target="_blank" rel="noopener">raadsregister</a>.'});
-$('soort').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;soort=b.dataset.s;max=20;[...$('soort').children].forEach(x=>x.setAttribute('aria-pressed',x===b));toon()});
-['zoek','wie','uitslag','jaar'].forEach(i=>$(i).addEventListener('input',()=>{max=20;toon()}));$('meer').addEventListener('click',()=>{max+=20;toon()});
+$('soort').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;soort=b.dataset.s;max=20;[...$('soort').children].forEach(x=>x.setAttribute('aria-pressed',x===b));toon();naarLijst()});
+['zoek','wie','uitslag','jaar'].forEach(i=>$(i).addEventListener('input',()=>{max=20;toon();naarLijst()}));$('meer').addEventListener('click',()=>{max+=20;toon()});
 }</script></body></html>
