@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tijdlijn VVD Heemskerk</title>
+<meta name="claude:search" content="Tijdlijn met alle moties, amendementen, initiatiefvoorstellen en raadsvragen van VVD Heemskerk sinds 1 april 2026. Bezoekers filteren op soort, raadslid en jaar en zoeken op titel of kenmerk. Blauwe kop, oranje tijdlijn en witte kaarten.">
+<meta name="description" content="Alle moties, amendementen, voorstellen en vragen van VVD Heemskerk in de gemeenteraad.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0a0f2b);--kaart:light-dark(#fff,#121a42);--ink:light-dark(#1d1d1d,#eef0fb);--soft:light-dark(#545a6b,#b7bedf);--blauw:light-dark(#0a2cca,#b3c0ff);--lijn:light-dark(#d7dcee,#33407c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Aeonik,Arial,Helvetica,sans-serif;overflow-x:clip}
+.w{max-width:1080px;margin:auto;padding-inline:20px}
+:focus-visible{outline:3px solid #ff6400;outline-offset:2px}
+header{background:#0a2cca;color:#fff;padding-block:clamp(32px,6vw,68px)}
+header b{color:#fff;font-size:17px}
+h1{font-size:clamp(38px,7vw,56px);line-height:1.05;letter-spacing:-.02em;margin:6px 0 14px}
+header p{margin:0;max-width:58ch;font-size:18px}
+main{padding-block:32px 48px}
+.k{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+button,input,select{font:inherit;min-height:44px;border:1px solid var(--lijn);border-radius:24px;background:var(--kaart);color:var(--ink);padding:8px 18px}
+button{cursor:pointer}button:hover{border-color:#0a2cca}button[aria-pressed=true]{background:#0a2cca;border-color:#0a2cca;color:#fff}
+#zoek{width:100%}.z{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.z select{flex:0 1 240px}
+#n{color:var(--soft);margin:0 0 20px}
+ol{list-style:none;margin:0;padding:0 0 0 32px;position:relative}
+ol::before{content:"";position:absolute;left:6px;top:14px;bottom:0;width:2px;background:var(--lijn)}
+li{position:relative;margin-bottom:22px;scroll-margin-top:16px;border:1px solid var(--lijn);border-radius:20px;background:var(--kaart);padding:20px 22px;box-shadow:0 1px 3px #0a2cca1f;display:grid;grid-template-columns:1fr auto;gap:0 24px;align-items:center}
+li::before{content:"";position:absolute;left:-33px;top:12px;width:14px;height:14px;border-radius:50%;background:#ff6400;border:2px solid var(--bg)}
+li:target{border-color:#ff6400;box-shadow:0 0 0 2px #ff6400}
+.t{display:flex;flex-wrap:wrap;gap:6px 9px;align-items:center;font-size:14px;color:var(--soft)}
+.t span{border-radius:14px;padding:2px 11px;background:#e3e8fb;color:#0a2cca}
+.t .motie,.t .initiatiefvoorstel{background:#0a2cca;color:#fff}.t .amendement{background:#ff6400;color:#1d1d1d}
+.t .aangenomen{background:#d3f5e2;color:#0b5132}.t .verworpen{background:#e4e5ea;color:#33363f}.t .in{background:#ffe3d1;color:#6b2a00}
+h2{font-size:21px;line-height:1.25;letter-spacing:-.01em;color:var(--blauw);margin:9px 0 5px}
+li p{margin:0 0 8px;max-width:68ch}.i{font-size:14px;color:var(--soft)}.i b{color:var(--ink)}
+.l{display:flex;flex-wrap:wrap;gap:2px 20px;margin:0}.l a{color:var(--blauw);padding-block:5px}
+time{background:light-dark(#fff0e6,#40210d);color:light-dark(#a03c00,#ffb486);font-weight:700;font-size:17px;border-radius:18px;padding:4px 14px;white-space:nowrap}
+@media(max-width:680px){li{grid-template-columns:1fr;padding:16px}time{justify-self:start;order:-1;margin-bottom:10px;font-size:15px}ol{padding-left:24px}li::before{left:-26px}ol::before{left:5px}.z select{flex:1 1 130px}}
+#meer{display:block;margin:28px auto 0;background:#0a2cca;border-color:#0a2cca;color:#fff}#meer[hidden]{display:none}
+footer{background:#0a2cca;color:#fff;padding-block:26px;font-size:15px}footer p{margin:0;max-width:75ch}footer a{color:#fff}
+</style></head><body>
+<header><div class="w"><b>Raadswerk</b><h1>Tijdlijn</h1><p>Alle moties, amendementen, voorstellen en vragen van VVD Heemskerk sinds 1 april 2026. Filter op soort, raadslid of jaar, of zoek op onderwerp.</p></div></header>
+<main class="w">
+<div class="k" id="soort" role="group" aria-label="Soort stuk"></div>
+<input id="zoek" type="search" placeholder="Zoek op titel, kenmerk of indiener" aria-label="Zoek op titel, kenmerk of indiener">
+<div class="z"><select id="wie" aria-label="Raadslid"></select><select id="uitslag" aria-label="Uitslag"></select><select id="jaar" aria-label="Jaar"></select></div>
+<p id="n" aria-live="polite">Tijdlijn laden</p><ol id="lijst"></ol><button id="meer" type="button">Toon meer</button></main>
+<footer><div class="w"><p><span id="stand"></span> Bron: het openbare <a href="https://heemskerk.raadsinformatie.nl/modules/6/moties_en_amendementen/view" target="_blank" rel="noopener">raadsregister van Heemskerk</a>. Bij moties en amendementen staat de dag van de raadsvergadering, bij vragen de dag van indiening.</p></div></footer>
+<script>{
+// Leden van de VVD-fractie voor het filter. Alleen wie een stuk heeft, komt in de lijst.
+const VVD=['Jan Geert Bakker','Marloes de Heer','Frank Hermans','Dennis Brasser','Michiel Crombeen'];
+const SOORT={Motie:'Moties',Amendement:'Amendementen',Initiatiefvoorstel:'Initiatiefvoorstellen','Schriftelijke vraag':'Schriftelijke vragen','Technische vraag':'Technische vragen'};
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),web=u=>/^https:\/\//.test(u)?esc(u):'#';
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''),anker=s=>(s.kenmerk||'stuk-'+s.id).trim().replace(/\s+/g,'-');
+const dag=d=>new Date(d+'T12:00').toLocaleDateString('nl-NL',{day:'numeric',month:'long',year:'numeric'});
+let alles=[],soort='',max=20;
+const kaart=s=>`<li id="${esc(anker(s))}"><div><div class="t"><span class="${esc(s.soort.split(' ')[0].toLowerCase())}">${esc(s.soort)}</span><span class="${esc(s.status.split(' ')[0].toLowerCase())}">${esc(s.status)}</span>${esc(s.kenmerk)}${s.stemming?' · '+esc(s.stemming):''}</div><h2>${esc(s.titel)}</h2><p>${esc(s.tekst)}</p><p class="i"><b>Indieners:</b> ${esc([s.fracties[0],...s.indieners.filter(x=>VVD.includes(x)),...s.fracties.slice(1)].join(', '))}</p><p class="l"><a href="${web(s.stuk)}" target="_blank" rel="noopener">Bekijk het stuk</a>${s.artikel?`<a href="${web(s.artikel)}" target="_blank" rel="noopener">Lees ons artikel</a>`:''}</p></div><time datetime="${esc(s.datum)}">${dag(s.datum)}</time></li>`;
+function toon(){const q=norm($('zoek').value).split(/\s+/),w=$('wie').value,u=$('uitslag').value,j=$('jaar').value;
+const r=alles.filter(s=>(!soort||s.soort===soort)&&(!w||s.indieners.includes(w))&&(!u||s.status===u)&&(!j||s.datum.startsWith(j))&&q.every(x=>s.z.includes(x)));
+$('lijst').innerHTML=r.slice(0,max).map(kaart).join('');$('meer').hidden=r.length<=max;
+$('n').textContent=r.length?r.length+(r.length===1?' stuk':' stukken'):'Geen stukken gevonden. Kies een ander filter of zoekwoord.'}
+const tel=(f,x)=>alles.filter(s=>f(s,x)).length;
+fetch('data.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{alles=d.stukken;
+alles.forEach(s=>s.z=norm([s.titel,s.officieel,s.tekst,s.kenmerk,...s.indieners,...s.fracties].join(' ')));
+$('soort').innerHTML=`<button type="button" aria-pressed="true" data-s="">Alles (${alles.length})</button>`+Object.keys(SOORT).map(k=>[k,tel((s,x)=>s.soort===x,k)]).filter(k=>k[1]).map(([k,n])=>`<button type="button" aria-pressed="false" data-s="${k}">${SOORT[k]} (${n})</button>`).join('');
+const opt=(id,naam,xs,f)=>$(id).innerHTML=`<option value="">${naam}</option>`+xs.map(x=>[x,tel(f,x)]).filter(x=>x[1]).map(([x,n])=>`<option value="${esc(x)}">${esc(x)} (${n})</option>`).join('');
+opt('wie','Alle raadsleden',VVD,(s,x)=>s.indieners.includes(x));opt('uitslag','Alle uitslagen',[...new Set(alles.map(s=>s.status))].sort(),(s,x)=>s.status===x);opt('jaar','Alle jaren',[...new Set(alles.map(s=>s.datum.slice(0,4)))],(s,x)=>s.datum.startsWith(x));
+$('stand').textContent='Bijgewerkt op '+new Date(d.bijgewerkt).toLocaleString('nl-NL',{dateStyle:'long',timeStyle:'short'})+'.';
+const h=decodeURIComponent(location.hash.slice(1));if(h&&alles.some(s=>anker(s)===h))max=alles.length;toon();if(h)$(h)?.scrollIntoView();
+}).catch(()=>{$('n').innerHTML='De tijdlijn laadt nu niet. Bekijk de stukken in het <a href="https://heemskerk.raadsinformatie.nl/modules/6/moties_en_amendementen/view" target="_blank" rel="noopener">raadsregister</a>.'});
+$('soort').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;soort=b.dataset.s;max=20;[...$('soort').children].forEach(x=>x.setAttribute('aria-pressed',x===b));toon()});
+['zoek','wie','uitslag','jaar'].forEach(i=>$(i).addEventListener('input',()=>{max=20;toon()}));$('meer').addEventListener('click',()=>{max+=20;toon()});
+}</script></body></html>

@@ -1,0 +1,889 @@
+{
+ "bijgewerkt": "2026-12-22T19:51+00:00",
+ "stukken": [
+  {
+   "id": 1242420,
+   "datum": "2026-12-17",
+   "soort": "Schriftelijke vraag",
+   "kenmerk": "SV 2026-069",
+   "status": "In behandeling",
+   "titel": "Serviceplein en hulp bij het vinden van werk",
+   "officieel": "Schriftelijke vragen HL PRO VVD Servicepein en Re integratiedienstverlening",
+   "tekst": "Vanaf 1 januari 2027 begeleidt de gemeente zelf meer inwoners naar werk. Wij willen weten hoe het Serviceplein nu werkt en of de organisatie al deze veranderingen tegelijk aankan.",
+   "indieners": [
+    "Debby van Schaik",
+    "Emmy Lamers-Kuijper",
+    "Frank Hermans"
+   ],
+   "fracties": [
+    "VVD",
+    "PRO Heemskerk",
+    "Heemskerk Lokaal"
+   ],
+   "stemming": "",
+   "beantwoord": "",
+   "stuk": "https://heemskerk.raadsinformatie.nl/modules/4/Raadsvragen/1242420",
+   "artikel": ""
+  },
+  {
+   "id": 1240435,
+   "datum": "2026-12-14",
+   "soort": "Schriftelijke vraag",
+   "kenmerk": "SV 2026-067",
+   "status": "In behandeling",
+   "titel": "Verkeersveiligheid rond ODIN",
+   "officieel": "Schriftelijke vragen CDA en VVD mbt verkeersveiligheid ODIN",
+   "tekst": "Wij vragen waar de geschatte kosten voor het fietspad op gebaseerd zijn. Ook willen we weten welke tijdelijke maatregelen mogelijk zijn tot de Hoflaan opnieuw is ingericht.",
+   "indieners": [
+    "Sindo Núñez Queija",
+    "Frank Hermans"
+   ],
+   "fracties": [
+    "VVD",
+    "CDA"
+   ],
+   "stemming": "",
+   "beantwoord": "",
+   "stuk": "https://heemskerk.raadsinformatie.nl/modules/4/Raadsvragen/1240435",
+   "artikel": ""
+  },
+  {
+   "id": 1239658,
+   "datum": "2026-12-10",
+   "soort": "Motie",
+   "kenmerk": "M 2026-36",
+   "status": "Verworpen",
+   "titel": "Onderzoek of sporthal De Waterakkers kan blijven",
+   "officieel": "Motie 20.1 VVD sporthal De Waterakkers en zwembad",
+   "tekst": "Wij wilden dat behoud van de sporthal wordt meegenomen in het onderzoek naar het zwembad, met alle kosten in één overzicht. Daar was geen meerderheid voor.",
+   "indieners": [
+    "Marloes de Heer"
+   ],
+   "fracties": [
+    "VVD"
+   ],
+   "stemming": "7 voor, 18 tegen",
+   "beantwoord": "",
+   "stuk": "https://heemskerk.raadsinformatie.nl/modules/6/Moties%20en%20amendementen/1239658",
+   "artikel": "https://www.vvd.nl/gemeente-heemskerk/nieuws/raad-schrapt-circulair-bouwen-sportzaal-leonardus/"
+  },
+  {
+   "id": 1238096,
+   "datum": "2026-12-10",
+   "soort": "Amendement",
+   "kenmerk": "A 2026-20",
+   "status": "Aangenomen",
+   "titel": "Duurzaamheidslening: eerst het geld in het fonds gebruiken",
+   "officieel": "Amendement 23.1 HL, VVD en HvH Duurzaamheidslening",
+   "tekst": "Het college wilde 600.000 euro extra in het fonds storten. De raad koos ervoor om eerst het geld te gebruiken dat er al is en pas aan te vullen als dat nodig is.",
+   "indieners": [
+    "Emmy Lamers-Kuijper",
+    "Marloes de Heer",
+    "Yara den Haan"
+   ],
+   "fracties": [
+    "VVD",
+    "Heemskerk Lokaal",
+    "Hart voor Heemskerk"
+   ],
+   "stemming": "18 voor, 7 tegen",
+   "beantwoord": "",
+   "stuk": "https://heemskerk.raadsinformatie.nl/modules/6/Moties%20en%20amendementen/1238096",
+   "artikel": "https://www.vvd.nl/gemeente-heemskerk/nieuws/raad-schrapt-circulair-bouwen-sportzaal-leonardus/"
+  },
+  {
+   "id": 1238094,
+   "datum": "2026-12-10",
+   "soort": "Amendement",
+   "kenmerk": "A 2026-19",
+   "status": "Aangenomen",
+   "titel": "Sportzaal Leonardus: niet circulair bouwen",
+   "officieel": "Amendement 20.1 VVD. HvH, FvD en CDA Duurzaamheid sportzaal Leonardus",
+   "tekst": "Circulair bouwen maakte de sportzaal bijna 569.000 euro duurder. Dat bedrag is uit het plan gehaald. De sportzaal wordt nog steeds energieneutraal.",
+   "indieners": [
+    "Marloes de Heer",
+    "Anita Perré-Meijer",
+    "Johan Deijkers",
+    "Isaura Núñez Casanova"
+   ],
+   "fracties": [
+    "VVD",
+    "Hart voor Heemskerk",
+    "Forum voor Democratie",
+    "CDA"
+   ],
+   "stemming": "17 voor, 8 tegen",
+   "beantwoord": "",
+   "stuk": "https://heemskerk.raadsinformatie.nl/modules/6/Moties%20en%20amendementen/1238094",
+   "artikel": "https://www.vvd.nl/gemeente-heemskerk/nieuws/raad-schrapt-circulair-bouwen-sportzaal-leonardus/"
+  },
+  {
+   "id": 1235396,
+   "datum": "2026-12-02",
+   "soort": "Technische vraag",
+   "kenmerk": "TV 2026-048",
+   "status": "Beantwoord",
+   "titel": "Duurzaamheidslening",
+   "officieel": "Technische vragen Heemskerk Lokaal en VVD duurzaamheidslening",
+   "tekst": "Vragen over hoeveel geld er in het fonds zit en hoeveel er de komende jaren nodig is. De antwoorden gebruikten we voor het amendement van 10 december.",
+   "indieners": [
+    "Emmy Lamers-Kuijper",
+    "Marloes de Heer"
+   ],
+   "fracties": [
+    "VVD",
+    "Heemskerk Lokaal"
+   ],
+   "stemming": "",
+   "beantwoord": "2026-12-08",
+   "stuk": "https://heemskerk.raadsinformatie.nl/modules/4/Raadsvragen/1235396",
+   "artikel": ""
+  },
+  {
+   "id": 1235390,
+   "datum": "2026-12-02",
+   "soort": "Technische vraag",
+   "kenmerk": "TV 2026-047",
+   "status": "Beantwoord",
+   "titel": "Sporthal De Waterakkers",
+   "officieel": "Technische vragen VVD sporthal de Waterakkers.",
+   "tekst": "Vragen over de boekwaarde van de sporthal en of is onderzocht wat het kost om de hal te behouden.",
+   "indieners": [
+    "Marloes de Heer"
+   ],
+   "fracties": [
+    "VVD"
+   ],
+   "stemming": "",
+   "beantwoord": "2026-12-10",
+   "stuk": "https://heemskerk.raadsinformatie.nl/modules/4/Raadsvragen/1235390",
+   "artikel": ""
+  },
+  {
+   "id": 1230461,
+   "datum": "2026-11-19",
+   "soort": "Technische vraag",
+   "kenmerk": "TV 2026-040",
+   "status": "Beantwoord",
+   "titel": "Nieuwbouw IKC Leonardus",
+   "officieel": "Technische vragen VVD IKC Leonardus",
+   "tekst": "Vragen over de dekking van de jaarlijkse lasten, de kosten van de sportzaal en de kosten die nog niet in het plan staan.",
+   "indieners": [
+    "Marloes de Heer"
+   ],
+   "fracties": [
+    "VVD"
+   ],
+   "stemming": "",
+   "beantwoord": "2026-11-25",
+   "stuk": "https://heemskerk.raadsinformatie.nl/modules/4/Raadsvragen/1230461",
+   "artikel": ""
+  },
+  {
+   "id": 1225854,
+   "datum": "2026-11-10",
+   "soort": "Motie",
+   "kenmerk": "M 2026-29",
+   "status": "Aangenomen",
+   "titel": "Plan van aanpak Componistenbuurt",
+   "officieel": "M5.5 Motie HL HvH CDA VVD over aanpak componistenbuurt",
+   "tekst": "Er komt een plan om de overlast in de Componistenbuurt aan te pakken.",
+   "indieners": [
+    "Hasan Yilmaz",
+    "Anita Perré-Meijer",
+    "Isaura Núñez Casanova",
+    "Marloes de Heer",
+    "Eus Hes"
+   ],
+   "fracties": [
+    "VVD",
+    "Heemskerk Lokaal",
+    "Hart voor Heemskerk",
+    "CDA",
+    "PRO Heemskerk"
+   ],
+   "stemming": "Unaniem",
+   "beantwoord": "",
+   "stuk": "https://heemskerk.raadsinformatie.nl/modules/6/Moties%20en%20amendementen/1225854",
+   "artikel": "https://www.vvd.nl/gemeente-heemskerk/nieuws/algemene-beschouwingen-de-gemeente-moet-weer-regie-nemen/"
+  },
+  {
+   "id": 1225748,
+   "datum": "2026-11-10",
+   "soort": "Amendement",
+   "kenmerk": "A 2026-16",
+   "status": "Aangenomen",
+   "titel": "Nieuwe cijfers van het Rijk verwerkt in de begroting",
+   "officieel": "A.6.1 Amendement CDA over verwerken effecten septembercirculaire",
+   "tekst": "Een technische aanpassing, zodat de begroting klopt met de septembercirculaire van het Rijk.",
+   "indieners": [
+    "Sindo Núñez Queija",
+    "Marco van der Ploeg",
+    "Wessa van de Kuijlen",
+    "Johan Deijkers",
+    "Jan Geert Bakker",
+    "Emmy Lamers-Kuijper"
+   ],
+   "fracties": [
+    "VVD",
+    "CDA",
+    "Hart voor Heemskerk",
+    "D66",
+    "Forum voor Democratie",
+    "Heemskerk Lokaal"
+   ],
+   "stemming": "Unaniem",
+   "beantwoord": "",
+   "stuk": "https://heemskerk.raadsinformatie.nl/modules/6/Moties%20en%20amendementen/1225748",
+   "artikel": ""
+  },
+  {
+   "id": 1225726,
+   "datum": "2026-11-10",
+   "soort": "Amendement",
+   "kenmerk": "A 2026-13",
+   "status": "Verworpen",
+   "titel": "OZB in 2027 niet verhogen",
+   "officieel": "A.5.2 Amendement VVD FvD over het niet verhogen van de OZB",
+   "tekst": "Wij stelden voor om de OZB een jaar niet te verhogen. Daar was geen meerderheid voor. Wel ging de verhoging omlaag van 4,04 naar 2,7 procent, met steun van de VVD.",
+   "indieners": [
+    "Jan Geert Bakker",
+    "Johan Deijkers"
+   ],
+   "fracties": [
+    "VVD",
+    "Forum voor Democratie"
+   ],
+   "stemming": "7 voor, 18 tegen",
+   "beantwoord": "",
+   "stuk": "https://heemskerk.raadsinformatie.nl/modules/6/Moties%20en%20amendementen/1225726",
+   "artikel": "https://www.vvd.nl/gemeente-heemskerk/nieuws/algemene-beschouwingen-de-gemeente-moet-weer-regie-nemen/"
+  },
+  {
+   "id": 1225684,
+   "datum": "2026-11-10",
+   "soort": "Motie",
+   "kenmerk": "M 2026-28",
+   "status": "Aangenomen",
+   "titel": "Aanpak gebruik van gemeentegrond (snippergroen)",
+   "officieel": "M7.1 Motie VADO VVD FvD over nota snippergroen",
+   "tekst": "Op veel plekken is gemeentegrond bij een tuin getrokken. Het college maakt daarom een plan van aanpak. De hele raad stemde voor.",
+   "indieners": [
+    "Marloes de Heer",
+    "Johan Deijkers"
+   ],
+   "fracties": [
+    "VVD",
+    "Forum voor Democratie"
+   ],
+   "stemming": "Unaniem",
+   "beantwoord": "",
+   "stuk": "https://heemskerk.raadsinformatie.nl/modules/6/Moties%20en%20amendementen/1225684",
+   "artikel": "https://www.vvd.nl/gemeente-heemskerk/nieuws/algemene-beschouwingen-de-gemeente-moet-weer-regie-nemen/"
+  },
+  {
+   "id": 1225675,
+   "datum": "2026-11-10",
+   "soort": "Motie",
+   "kenmerk": "M 2026-27",
+   "status": "Aangenomen",
+   "titel": "Inzicht in de kosten van de bijstand",
+   "officieel": "M5.4 Motie VVD HVH D66 FvD over inzicht kosten bijstandsuitkeringen",
+   "tekst": "De raad krijgt inzicht in wat de bijstand kost en hoeveel geld de gemeente daarvoor van het Rijk krijgt.",
+   "indieners": [
+    "Frank Hermans",
+    "Anita Perré-Meijer",
+    "Wessa van de Kuijlen",
+    "Johan Deijkers",
+    "Emmy Lamers-Kuijper"
+   ],
+   "fracties": [
+    "VVD",
+    "Hart voor Heemskerk",
+    "D66",
+    "Forum voor Democratie",
+    "Heemskerk Lokaal"
+   ],
+   "stemming": "",
+   "beantwoord": "",
+   "stuk": "https://heemskerk.raadsinformatie.nl/modules/6/Moties%20en%20amendementen/1225675",
+   "artikel": "https://www.vvd.nl/gemeente-heemskerk/nieuws/algemene-beschouwingen-de-gemeente-moet-weer-regie-nemen/"
+  },
+  {
+   "id": 1223372,
+   "datum": "2026-11-10",
+   "soort": "Motie",
+   "kenmerk": "M 2026-25",
+   "status": "Aangenomen",
+   "titel": "Snellere reparatie van Wmo-hulpmiddelen",
+   "officieel": "Motie M5.1 Plan van aanpak voor knelpunten WMO-hulpmiddelen",
+   "tekst": "Inwoners wachten soms te lang op de reparatie van hun hulpmiddel. Het college maakt een plan van aanpak en zorgt voor een vast aanspreekpunt. De raad hoort hier uiterlijk in april 2027 meer over.",
+   "indieners": [
+    "Emmy Lamers-Kuijper",
+    "Frank Hermans",
+    "Wessa van de Kuijlen",
+    "Anita Perré-Meijer",
+    "Johan Deijkers",
+    "Isaura Núñez Casanova"
+   ],
+   "fracties": [
+    "VVD",
+    "Heemskerk Lokaal",
+    "D66",
+    "Hart voor Heemskerk",
+    "Forum voor Democratie",
+    "CDA"
+   ],
+   "stemming": "Unaniem",
+   "beantwoord": "",
+   "stuk": "https://heemskerk.raadsinformatie.nl/modules/6/Moties%20en%20amendementen/1223372",
+   "artikel": ""
+  },
+  {
+   "id": 1218622,
+   "datum": "2026-10-29",
+   "soort": "Motie",
+   "kenmerk": "M 2026-22",
+   "status": "Aangenomen",
+   "titel": "Parkeren van hulp- en zorgvoertuigen",
+   "officieel": "Motie VADO parkeren hulpverlenings en zorgvoertuigen",
+   "tekst": "De dierenambulance mag nu nergens in de bebouwde kom parkeren, omdat het voertuig te hoog is. Het college onderzoekt een oplossing. De hele raad stemde voor.",
+   "indieners": [
+    "Marloes de Heer",
+    "Tobias Nijboer",
+    "Isaura Núñez Casanova",
+    "Wessa van de Kuijlen",
+    "Anita Perré-Meijer"
+   ],
+   "fracties": [
+    "VVD",
+    "Heemskerk Lokaal",
+    "CDA",
+    "D66",
+    "Hart voor Heemskerk"
+   ],
+   "stemming": "Unaniem",
+   "beantwoord": "",
+   "stuk": "https://heemskerk.raadsinformatie.nl/modules/6/Moties%20en%20amendementen/1218622",
+   "artikel": "https://www.vvd.nl/gemeente-heemskerk/nieuws/raad-steunt-vvd-motie-dierenambulance-unaniem/"
+  },
+  {
+   "id": 1219591,
+   "datum": "2026-10-28",
+   "soort": "Technische vraag",
+   "kenmerk": "TV 2026-037",
+   "status": "Beantwoord",
+   "titel": "Snippergroen en gemeentegrond",
+   "officieel": "Technische vragen VVD snippergroen gemeentegrond",
+   "tekst": "Vragen over gemeentegrond die zonder afspraak wordt gebruikt. De antwoorden waren de basis voor onze motie van 10 november.",
+   "indieners": [
+    "Marloes de Heer"
+   ],
+   "fracties": [
+    "VVD"
+   ],
+   "stemming": "",
+   "beantwoord": "2026-11-03",
+   "stuk": "https://heemskerk.raadsinformatie.nl/modules/4/Raadsvragen/1219591",
+   "artikel": ""
+  },
+  {
+   "id": 1213737,
+   "datum": "2026-10-13",
+   "soort": "Schriftelijke vraag",
+   "kenmerk": "SV 2026-056",
+   "status": "Beantwoord",
+   "titel": "Cijfers en toekomst van IJmond Werkt!",
+   "officieel": "Schriftelijke vragen HL VVD IJW 8 maandsrapportage 2026",
+   "tekst": "Vragen over het financiële resultaat, de toekomst van de organisatie en de begeleiding van Heemskerkse inwoners.",
+   "indieners": [
+    "Emmy Lamers-Kuijper",
+    "Frank Hermans"
+   ],
+   "fracties": [
+    "VVD",
+    "Heemskerk Lokaal"
+   ],
+   "stemming": "",
+   "beantwoord": "2026-11-10",
+   "stuk": "https://heemskerk.raadsinformatie.nl/modules/4/Raadsvragen/1213737",
+   "artikel": ""
+  },
+  {
+   "id": 1206818,
+   "datum": "2026-09-28",
+   "soort": "Initiatiefvoorstel",
+   "kenmerk": "",
+   "status": "In behandeling",
+   "titel": "Aanpak van femicide",
+   "officieel": "Initiatiefvoorstel PRO VVD Femicide Heemskerk",
+   "tekst": "Een voorstel voor meer veiligheid voor vrouwen en meisjes in Heemskerk. Eerst bespreekt de commissie het, daarna neemt de raad een besluit.",
+   "indieners": [
+    "Marloes de Heer",
+    "Debby van Schaik"
+   ],
+   "fracties": [
+    "VVD",
+    "PRO Heemskerk"
+   ],
+   "stemming": "",
+   "beantwoord": "",
+   "stuk": "https://heemskerk.raadsinformatie.nl/modules/19/Raads-%20en%20commissievoorstellen/1206818",
+   "artikel": "https://www.vvd.nl/gemeente-heemskerk/nieuws/pro-en-vvd-heemskerk-samen-in-actie-tegen-femicide/"
+  },
+  {
+   "id": 1200461,
+   "datum": "2026-09-14",
+   "soort": "Technische vraag",
+   "kenmerk": "TV 2026-024",
+   "status": "Beantwoord",
+   "titel": "Tuindersgebied: de feiten op een rij",
+   "officieel": "Technische vragen VVD Tuindersgebied",
+   "tekst": "Vragen over het onderzoek van de omgevingsdienst naar het gebruik van het gebied.",
+   "indieners": [
+    "Marloes de Heer"
+   ],
+   "fracties": [
+    "VVD"
+   ],
+   "stemming": "",
+   "beantwoord": "2026-09-21",
+   "stuk": "https://heemskerk.raadsinformatie.nl/modules/4/Raadsvragen/1200461",
+   "artikel": ""
+  },
+  {
+   "id": 1200455,
+   "datum": "2026-09-14",
+   "soort": "Schriftelijke vraag",
+   "kenmerk": "SV 2026-045",
+   "status": "Beantwoord",
+   "titel": "Regels en handhaving in het Tuindersgebied",
+   "officieel": "Schriftelijke vragen VVD Tuindersgebied",
+   "tekst": "Vragen over de keuzes van het college, de aanpak van overtredingen en de kosten.",
+   "indieners": [
+    "Marloes de Heer"
+   ],
+   "fracties": [
+    "VVD"
+   ],
+   "stemming": "",
+   "beantwoord": "2026-10-26",
+   "stuk": "https://heemskerk.raadsinformatie.nl/modules/4/Raadsvragen/1200455",
+   "artikel": ""
+  },
+  {
+   "id": 1197352,
+   "datum": "2026-09-03",
+   "soort": "Schriftelijke vraag",
+   "kenmerk": "SV 2026-039",
+   "status": "Beantwoord",
+   "titel": "Schrijversbuurt: verdeling tussen gemeente en Woon op Maat",
+   "officieel": "Schriftelijke vragen VVD toelichting GREX Schrijversbuurt",
+   "tekst": "Wij vroegen uitleg over de verdeelsleutel tussen de gemeente en de woningcorporatie.",
+   "indieners": [
+    "Jan Geert Bakker"
+   ],
+   "fracties": [
+    "VVD"
+   ],
+   "stemming": "",
+   "beantwoord": "2026-09-16",
+   "stuk": "https://heemskerk.raadsinformatie.nl/modules/4/Raadsvragen/1197352",
+   "artikel": ""
+  },
+  {
+   "id": 1197342,
+   "datum": "2026-09-03",
+   "soort": "Technische vraag",
+   "kenmerk": "TV 2026-022",
+   "status": "Beantwoord",
+   "titel": "Schrijversbuurt: resultaat van het bouwplan",
+   "officieel": "Technische vragen VVD resultaten GREX Schrijversbuurt",
+   "tekst": "Wij vroegen uitleg over het verwachte resultaat, de investering en de kosten.",
+   "indieners": [
+    "Jan Geert Bakker"
+   ],
+   "fracties": [
+    "VVD"
+   ],
+   "stemming": "",
+   "beantwoord": "2026-09-08",
+   "stuk": "https://heemskerk.raadsinformatie.nl/modules/4/Raadsvragen/1197342",
+   "artikel": ""
+  },
+  {
+   "id": 1197223,
+   "datum": "2026-09-03",
+   "soort": "Technische vraag",
+   "kenmerk": "TV 2026-021",
+   "status": "Beantwoord",
+   "titel": "Vergunning voor de feestweek",
+   "officieel": "Technische vragen VVD Publicatietiming evenementenvergunning feestweek",
+   "tekst": "De vergunning werd een paar dagen voor de feestweek bekendgemaakt. Wij vroegen of dat eerder kan, zodat inwoners op tijd kunnen reageren.",
+   "indieners": [
+    "Marloes de Heer"
+   ],
+   "fracties": [
+    "VVD"
+   ],
+   "stemming": "",
+   "beantwoord": "2026-09-10",
+   "stuk": "https://heemskerk.raadsinformatie.nl/modules/4/Raadsvragen/1197223",
+   "artikel": ""
+  },
+  {
+   "id": 1194817,
+   "datum": "2026-08-26",
+   "soort": "Schriftelijke vraag",
+   "kenmerk": "SV 2026-035",
+   "status": "Beantwoord",
+   "titel": "Parkeren van grote voertuigen",
+   "officieel": "Schriftelijke vragen VVD parkeren grote voertuigen",
+   "tekst": "Vervolgvragen over de dierenambulance en de regels voor hoge voertuigen in de bebouwde kom.",
+   "indieners": [
+    "Marloes de Heer"
+   ],
+   "fracties": [
+    "VVD"
+   ],
+   "stemming": "",
+   "beantwoord": "2026-09-22",
+   "stuk": "https://heemskerk.raadsinformatie.nl/modules/4/Raadsvragen/1194817",
+   "artikel": ""
+  },
+  {
+   "id": 1194602,
+   "datum": "2026-08-26",
+   "soort": "Technische vraag",
+   "kenmerk": "TV 2026-020",
+   "status": "Beantwoord",
+   "titel": "Jeugdoverlast in de Componistenbuurt",
+   "officieel": "Technische vragen VVD Componistenbuurt overlast jeugd",
+   "tekst": "Vragen over de overlast en wat de gemeente eraan doet.",
+   "indieners": [
+    "Marloes de Heer"
+   ],
+   "fracties": [
+    "VVD"
+   ],
+   "stemming": "",
+   "beantwoord": "2026-10-07",
+   "stuk": "https://heemskerk.raadsinformatie.nl/modules/4/Raadsvragen/1194602",
+   "artikel": ""
+  },
+  {
+   "id": 1194024,
+   "datum": "2026-08-24",
+   "soort": "Technische vraag",
+   "kenmerk": "TV 2026-019",
+   "status": "Beantwoord",
+   "titel": "Regels voor het parkeren van grote voertuigen",
+   "officieel": "Technische vragen parkeren grote voertuigen artikel 5 8 Apv",
+   "tekst": "Vragen over de parkeerregels waardoor de dierenambulance in de knel komt.",
+   "indieners": [
+    "Marloes de Heer"
+   ],
+   "fracties": [
+    "VVD"
+   ],
+   "stemming": "",
+   "beantwoord": "2026-08-26",
+   "stuk": "https://heemskerk.raadsinformatie.nl/modules/4/Raadsvragen/1194024",
+   "artikel": ""
+  },
+  {
+   "id": 1193962,
+   "datum": "2026-08-24",
+   "soort": "Technische vraag",
+   "kenmerk": "TV 2026-018",
+   "status": "Beantwoord",
+   "titel": "Feesttent tijdens de feestweek",
+   "officieel": "Technische vragen VVD Feesttent tijdens de feestweek 2026",
+   "tekst": "Vragen over waarom er in 2026 geen grote feesttent in de vergunning stond en wat er nog mogelijk was.",
+   "indieners": [
+    "Marloes de Heer"
+   ],
+   "fracties": [
+    "VVD"
+   ],
+   "stemming": "",
+   "beantwoord": "2026-08-25",
+   "stuk": "https://heemskerk.raadsinformatie.nl/modules/4/Raadsvragen/1193962",
+   "artikel": ""
+  },
+  {
+   "id": 1193769,
+   "datum": "2026-08-21",
+   "soort": "Technische vraag",
+   "kenmerk": "TV 2026-017",
+   "status": "Beantwoord",
+   "titel": "Nesten van de Aziatische hoornaar",
+   "officieel": "Technische vragen VVD Aziatische hoornaar",
+   "tekst": "Vragen over het beleid en het budget voor het weghalen van nesten.",
+   "indieners": [
+    "Marloes de Heer"
+   ],
+   "fracties": [
+    "VVD"
+   ],
+   "stemming": "",
+   "beantwoord": "2026-08-26",
+   "stuk": "https://heemskerk.raadsinformatie.nl/modules/4/Raadsvragen/1193769",
+   "artikel": ""
+  },
+  {
+   "id": 1193768,
+   "datum": "2026-08-21",
+   "soort": "Schriftelijke vraag",
+   "kenmerk": "SV 2026-033",
+   "status": "Beantwoord",
+   "titel": "Aziatische hoornaar: wie doet wat?",
+   "officieel": "Schriftelijke vragen VVD Aziatische hoornaar",
+   "tekst": "Vragen over de werkwijze bij nesten op gemeentegrond en waar inwoners een nest kunnen melden.",
+   "indieners": [
+    "Marloes de Heer"
+   ],
+   "fracties": [
+    "VVD"
+   ],
+   "stemming": "",
+   "beantwoord": "2026-10-20",
+   "stuk": "https://heemskerk.raadsinformatie.nl/modules/4/Raadsvragen/1193768",
+   "artikel": ""
+  },
+  {
+   "id": 1179515,
+   "datum": "2026-06-25",
+   "soort": "Motie",
+   "kenmerk": "M 2026-16",
+   "status": "Aangenomen",
+   "titel": "Nederlandse vlag in de raadzaal",
+   "officieel": "Motie Nederlandse vlag raadzaal",
+   "tekst": "Een verzoek om de Nederlandse vlag een plek te geven naast de Heemskerkse vlag. De vlag staat er inmiddels.",
+   "indieners": [
+    "Sindo Núñez Queija",
+    "Anita Perré-Meijer",
+    "Johan Deijkers",
+    "Tobias Nijboer",
+    "Jan Geert Bakker"
+   ],
+   "fracties": [
+    "VVD",
+    "CDA",
+    "Hart voor Heemskerk",
+    "Forum voor Democratie",
+    "Heemskerk Lokaal"
+   ],
+   "stemming": "Unaniem",
+   "beantwoord": "",
+   "stuk": "https://heemskerk.raadsinformatie.nl/modules/6/Moties%20en%20amendementen/1179515",
+   "artikel": ""
+  },
+  {
+   "id": 1178768,
+   "datum": "2026-06-25",
+   "soort": "Amendement",
+   "kenmerk": "A 2026-08",
+   "status": "Aangenomen",
+   "titel": "Meer grip van de raad op regionale jeugdhulp",
+   "officieel": "Amendement commissie GR Jeugdregio ZKIJ",
+   "tekst": "Heemskerk vraagt om een commissie van raadsleden uit de hele regio. Zo houdt de raad zicht op de keuzes en de kosten van de jeugdhulp.",
+   "indieners": [
+    "Sindo Núñez Queija",
+    "Emmy Lamers-Kuijper",
+    "Anita Perré-Meijer",
+    "Frank Hermans",
+    "Sacha Kaizer",
+    "Wessa van de Kuijlen"
+   ],
+   "fracties": [
+    "VVD",
+    "CDA",
+    "D66",
+    "Heemskerk Lokaal",
+    "Forum voor Democratie",
+    "Hart voor Heemskerk"
+   ],
+   "stemming": "Unaniem",
+   "beantwoord": "",
+   "stuk": "https://heemskerk.raadsinformatie.nl/modules/6/Moties%20en%20amendementen/1178768",
+   "artikel": ""
+  },
+  {
+   "id": 1178689,
+   "datum": "2026-06-25",
+   "soort": "Motie",
+   "kenmerk": "M 2026-13",
+   "status": "Aangenomen",
+   "titel": "Toekomst van IJmond Werkt!",
+   "officieel": "Motie Toekomstbestendigheid IJmond Werkt!",
+   "tekst": "Uiterlijk in 2027 komt er een onderzoek naar de toekomst van IJmond Werkt! en de financiële risico's voor de gemeenten.",
+   "indieners": [
+    "Emmy Lamers-Kuijper",
+    "Frank Hermans",
+    "Johan Deijkers",
+    "Marco van der Ploeg",
+    "Sindo Núñez Queija",
+    "Jorge van Vliet",
+    "Eus Hes"
+   ],
+   "fracties": [
+    "VVD",
+    "Heemskerk Lokaal",
+    "Hart voor Heemskerk",
+    "Forum voor Democratie",
+    "PRO Heemskerk",
+    "D66",
+    "CDA"
+   ],
+   "stemming": "Unaniem",
+   "beantwoord": "",
+   "stuk": "https://heemskerk.raadsinformatie.nl/modules/6/Moties%20en%20amendementen/1178689",
+   "artikel": ""
+  },
+  {
+   "id": 1178290,
+   "datum": "2026-06-25",
+   "soort": "Motie",
+   "kenmerk": "M 2026-12",
+   "status": "Aangenomen",
+   "titel": "Begeleiding naar werk: eerst inzicht, dan geld uitgeven",
+   "officieel": "Motie Inzicht in benodigde middelen lokale re-integratiedienstverlening",
+   "tekst": "Er gaat 939.000 euro minder naar IJmond Werkt! De raad wil eerst verschillende keuzes met de kosten zien voordat dit geld opnieuw wordt uitgegeven.",
+   "indieners": [
+    "Frank Hermans",
+    "Emmy Lamers-Kuijper",
+    "Sindo Núñez Queija",
+    "Jorge van Vliet",
+    "Eus Hes",
+    "Johan Deijkers",
+    "Marco van der Ploeg"
+   ],
+   "fracties": [
+    "VVD",
+    "Heemskerk Lokaal",
+    "Hart voor Heemskerk",
+    "CDA",
+    "D66",
+    "PRO Heemskerk",
+    "Forum voor Democratie"
+   ],
+   "stemming": "Unaniem",
+   "beantwoord": "",
+   "stuk": "https://heemskerk.raadsinformatie.nl/modules/6/Moties%20en%20amendementen/1178290",
+   "artikel": ""
+  },
+  {
+   "id": 1172945,
+   "datum": "2026-06-08",
+   "soort": "Technische vraag",
+   "kenmerk": "TV 2026-013",
+   "status": "Beantwoord",
+   "titel": "Standplaatsen De Elzenhof",
+   "officieel": "Technische vragen raadsvoorstel Uitbreiding koopstandplaatsen De Elzenhof",
+   "tekst": "Vragen over de grondprijs, de risico's en de kosten die nog niet in de raming stonden.",
+   "indieners": [
+    "Marloes de Heer"
+   ],
+   "fracties": [
+    "VVD"
+   ],
+   "stemming": "",
+   "beantwoord": "2026-06-11",
+   "stuk": "https://heemskerk.raadsinformatie.nl/modules/4/Raadsvragen/1172945",
+   "artikel": ""
+  },
+  {
+   "id": 1169345,
+   "datum": "2026-05-28",
+   "soort": "Motie",
+   "kenmerk": "M 2026-10",
+   "status": "Aangenomen",
+   "titel": "Veiligheid Cornelis Geelvinckstraat",
+   "officieel": "Motie VADO Directe aanpak veiligheid Cornelis Geelvinckstraat",
+   "tekst": "Ouders, jongeren en omwonenden maakten zich zorgen over de veiligheid bij het skatepark. De hele raad steunde onze motie voor een directe aanpak.",
+   "indieners": [
+    "Frank Hermans",
+    "Emmy Lamers-Kuijper",
+    "Anita Perré-Meijer",
+    "Johan Deijkers",
+    "Eus Hes",
+    "Jorge van Vliet",
+    "Isaura Núñez Casanova"
+   ],
+   "fracties": [
+    "VVD",
+    "Heemskerk Lokaal",
+    "Hart voor Heemskerk",
+    "Forum voor Democratie",
+    "PRO Heemskerk",
+    "D66",
+    "CDA"
+   ],
+   "stemming": "Unaniem",
+   "beantwoord": "",
+   "stuk": "https://heemskerk.raadsinformatie.nl/modules/6/Moties%20en%20amendementen/1169345",
+   "artikel": "https://www.vvd.nl/gemeente-heemskerk/nieuws/verslag-raadsvergadering-28-mei-2026/"
+  },
+  {
+   "id": 1168767,
+   "datum": "2026-05-26",
+   "soort": "Schriftelijke vraag",
+   "kenmerk": "SV 2026-021",
+   "status": "Beantwoord",
+   "titel": "AZC Tolweg: overeenkomst en rol van de raad",
+   "officieel": "Schriftelijke vragen VVD BOV AZC, stikstof, netcongestie en de rol van de raad",
+   "tekst": "Vragen over de overeenkomst, stikstof, de drukte op het stroomnet en de invloed van de raad.",
+   "indieners": [
+    "Marloes de Heer"
+   ],
+   "fracties": [
+    "VVD"
+   ],
+   "stemming": "",
+   "beantwoord": "2026-06-25",
+   "stuk": "https://heemskerk.raadsinformatie.nl/modules/4/Raadsvragen/1168767",
+   "artikel": ""
+  },
+  {
+   "id": 1168754,
+   "datum": "2026-05-26",
+   "soort": "Technische vraag",
+   "kenmerk": "TV 2026-011",
+   "status": "Beantwoord",
+   "titel": "AZC Tolweg: stikstof en stroomnet",
+   "officieel": "Technische vragen VVD BOV AZC, stikstof, netcongestie",
+   "tekst": "Vragen over de onderbouwing van stikstof en de aansluiting op het stroomnet.",
+   "indieners": [
+    "Marloes de Heer"
+   ],
+   "fracties": [
+    "VVD"
+   ],
+   "stemming": "",
+   "beantwoord": "2026-06-09",
+   "stuk": "https://heemskerk.raadsinformatie.nl/modules/4/Raadsvragen/1168754",
+   "artikel": ""
+  },
+  {
+   "id": 1152398,
+   "datum": "2026-04-10",
+   "soort": "Technische vraag",
+   "kenmerk": "TV 2026-007",
+   "status": "Beantwoord",
+   "titel": "Stikstof en vertraging bij woningbouw",
+   "officieel": "Stikstofdossiers en voortgang projecten",
+   "tekst": "Het project De Heerlijkheid Curtis liep vertraging op door stikstof. Wij vroegen om de onderliggende stukken en wat dit betekent voor andere projecten.",
+   "indieners": [
+    "Marloes de Heer"
+   ],
+   "fracties": [
+    "VVD"
+   ],
+   "stemming": "",
+   "beantwoord": "2026-04-17",
+   "stuk": "https://heemskerk.raadsinformatie.nl/modules/4/Raadsvragen/1152398",
+   "artikel": ""
+  }
+ ]
+}
