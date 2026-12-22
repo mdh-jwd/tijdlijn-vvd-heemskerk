@@ -57,7 +57,12 @@ const dag=d=>new Date(d+'T12:00').toLocaleDateString('nl-NL',{day:'numeric',mont
 let alles=[],soort='',max=20;
 const kaart=s=>`<li id="${esc(anker(s))}"><div><div class="t"><span class="${esc(s.soort.split(' ')[0].toLowerCase())}">${esc(s.soort)}</span><span class="${esc(s.status.split(' ')[0].toLowerCase())}">${esc(s.status)}</span>${esc(s.kenmerk)}${s.stemming?' · '+esc(s.stemming):''}</div><h2>${esc(s.titel)}</h2><p>${esc(s.tekst)}</p><p class="i"><b>Indieners:</b> ${esc([s.fracties[0],...s.indieners.filter(x=>VVD.includes(x)),...s.fracties.slice(1)].join(', '))}</p><p class="l"><a href="${web(s.stuk)}" target="_blank" rel="noopener">Bekijk het stuk</a>${s.artikel?`<a href="${web(s.artikel)}" target="_blank" rel="noopener">Lees ons artikel</a>`:''}</p></div><time datetime="${esc(s.datum)}">${dag(s.datum)}</time></li>`;
 function toon(){const q=norm($('zoek').value).split(/\s+/),w=$('wie').value,u=$('uitslag').value,j=$('jaar').value;
-const r=alles.filter(s=>(!soort||s.soort===soort)&&(!w||s.indieners.includes(w))&&(!u||s.status===u)&&(!j||s.datum.startsWith(j))&&q.every(x=>s.z.includes(x)));
+// Elk filter telt mee met de andere filters, maar niet met zichzelf
+const past={soort:(s,x)=>!x||s.soort===x,wie:(s,x)=>!x||s.indieners.includes(x),uitslag:(s,x)=>!x||s.status===x,jaar:(s,x)=>!x||s.datum.startsWith(x)},nu={soort,wie:w,uitslag:u,jaar:j};
+const kies=(k,v)=>alles.filter(s=>Object.keys(past).every(f=>past[f](s,f===k?v:nu[f]))&&q.every(x=>s.z.includes(x)));
+[...$('soort').children].forEach(b=>b.textContent=`${b.dataset.s?SOORT[b.dataset.s]:'Alles'} (${kies('soort',b.dataset.s).length})`);
+['wie','uitslag','jaar'].forEach(k=>[...$(k).options].forEach(o=>{if(o.value)o.textContent=`${o.value} (${kies(k,o.value).length})`}));
+const r=kies();
 $('lijst').innerHTML=r.slice(0,max).map(kaart).join('');$('meer').hidden=r.length<=max;
 $('n').textContent=r.length?r.length+(r.length===1?' stuk':' stukken'):'Geen stukken gevonden. Kies een ander filter of zoekwoord.'}
 const tel=(f,x)=>alles.filter(s=>f(s,x)).length;
