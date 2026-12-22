@@ -1,6 +1,6 @@
 # Tijdlijn VVD Heemskerk
 
-Alle moties, amendementen, initiatiefvoorstellen, schriftelijke en technische vragen waarop de VVD als indiener staat, sinds 1 april 2026.
+Alle moties, amendementen, initiatiefvoorstellen, schriftelijke en technische vragen waarop de VVD als indiener staat, uit de huidige raadsperiode.
 
 - `index.html` is de pagina en `data.json` bevat de stukken.
 - `teksten.json` bevat eigen titels, uitleg en links naar nieuwsartikelen, per nummer uit het raadsregister.
